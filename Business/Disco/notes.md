@@ -5,3 +5,6 @@ Offering a B2B discount service to merchants is illegal because it constitutes g
 Creating a shopify widget to offer discounts through games is a viable option, but has been done before. 
 
 Hypedrop makes a tonne of money through shit games and 
+Lotteries for small, niche products that people actually can relate to (Cost of living)
+The two currency model still works overseas 
+
