@@ -8,3 +8,12 @@ Hypedrop makes a tonne of money through shit games and
 Lotteries for small, niche products that people actually can relate to (Cost of living) is still a good idea 
 The two currency model still works overseas 
 Being able to give people discounts on things by playing games they're buying is still a good idea 
+
+
+Trends
+
+everyone uses AI now. its not new. 
+Australia is tightening its gambling statute for the first time in 25 years 
+Prediction markets are very much accepted 
+
+
