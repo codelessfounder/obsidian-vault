@@ -344,10 +344,10 @@
           }
         ],
         "direction": "vertical",
-        "x": 2381,
+        "x": 416,
         "y": 25,
-        "width": 1059,
-        "height": 1339,
+        "width": 1024,
+        "height": 799,
         "maximize": false,
         "zoom": 0
       }
