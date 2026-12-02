@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Business/CV/Job interviews.md",
+                "file": "Personal/Buckets/1. Execute.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Job interviews"
+              "title": "1. Execute"
             }
           },
           {
@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -112,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "EH",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -136,7 +136,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -344,24 +345,25 @@
           }
         ],
         "direction": "vertical",
-        "x": 2416,
+        "x": 2382,
         "y": 25,
-        "width": 1024,
+        "width": 1058,
         "height": 799,
         "maximize": false,
         "zoom": 0
       }
     ]
   },
-  "active": "0dc4307d1522cb89",
+  "active": "632df911ff7184cf",
   "lastOpenFiles": [
-    "Business/Disco/notes.md",
     "Personal/Buckets/1. Execute.md",
+    "Business/CV/Job interviews.md",
+    "Business/Apparate/Corporate Introduction Script.md",
+    "Employment Hero Pricing.md",
+    "Business/Disco/notes.md",
     "Personal/Buckets/2. Build.md",
     "Business/Disco/Giveaways.md",
     "RP.md",
-    "Employment Hero Pricing.md",
-    "Business/Apparate/Corporate Introduction Script.md",
     "Business/AI Training/AI Training.md",
     "Personal/Ethos/Objectives.md",
     "Business/Disco/Australian Statute.md",
@@ -390,7 +392,6 @@
     "Personal/Interests/Dating.md",
     "Personal/Interests/Via.md",
     "Personal/Interests/Restaurants.md",
-    "Business/CV/Job interviews.md",
     "asset 14.svg",
     "Principles.png.md",
     "Business/Disco/Dev (Product).md",

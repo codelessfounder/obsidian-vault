@@ -16,4 +16,6 @@ everyone uses AI now. its not new.
 Australia is tightening its gambling statute for the first time in 25 years 
 Prediction markets are very much accepted 
 
-### resume ley: FD92H3
+
+
+
