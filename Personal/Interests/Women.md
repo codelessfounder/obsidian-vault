@@ -53,6 +53,10 @@ Hinge Prompts:
 
 *we're on the same page about voice notes and calling *
 
+Two truths and a lie:
+1. I ripped my shorts on Bondi Beach in front of hundreds of people 
+2. 
+
 
 ---
 
