@@ -64,9 +64,10 @@ Conditions:
 
 
 revenue model:
-- SaaS
-- Performance based (%)
-- 
+1. SaaS
+	1. 
+2. Performance based (%)
+
 
 
 
