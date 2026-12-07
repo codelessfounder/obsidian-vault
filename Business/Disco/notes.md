@@ -23,3 +23,6 @@ A site where two people play a game against each other to win money off the othe
 
  What I'm interested in:
 
+users playing games for the chance to win discounts on items they're buying 
+Users playing against other users in zero sum games to win "discounts" on items off of each other
+Offering a B2B service that lets merchants offer trade promotions to their customers. Merchant inventory will be the consideration for 
