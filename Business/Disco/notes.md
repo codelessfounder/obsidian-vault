@@ -76,11 +76,6 @@ revenue model:
 
 
 
-
-"""Many Australian SaaS promotion platforms either exclude SA residents from instant-win modes"""
-
-
-
 ---
 competitors:
 
