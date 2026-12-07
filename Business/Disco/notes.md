@@ -59,7 +59,7 @@ Conditions:
 1. Games must not mimic casino style games. In SA, instant win/break-open games may be illegal
 2. Refunds privileges are still retained by the customer under ACL (for faulty goods, not change of mind)
 	1. T&Cs should state that if an item entered into a trade promotion is returned for a change-of-mind refund, the promotional entry is voided (preventing people from buying 6 hoodies, winning 1 free, and returning the other 5 for cash)
-3. 
+
 
 
 
@@ -69,6 +69,7 @@ revenue model:
 	2. tier two: multi-SKU campaigns, A/B odds testing
 	3. tier three: ???
 2. Performance based (%)
+	1. 1.5-2.5% of GMV (see ShopXR business model)
 
 
 
