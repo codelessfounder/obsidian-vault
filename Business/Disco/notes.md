@@ -50,7 +50,24 @@ User flow:
 4. Disco triggers a payment gateway (likely Stripe) authorisation hold for $100 on the customer's card. 
 5. Customer is redirected to the Disco Modal
 6. Customer is prompted to open a Disco mystery box to reveal their outcome
-7. Customer sees the outcome of their 
+7. Customer sees the outcome of the trade promotion 
+	1. Customer loses. Stripe captures $100/ Standard receipt for $100 hoodie. Order sent to fulfilment
+	2. Customer wins. Stripe voids the the $100 authorisation. Customer is not charged. Order sent to fulfilment. Receipt shows $100 item + $100 promotional prize discount. Prize pool UI drops from 10 to 9. 
+
+
+Conditions:
+1. Games must not mimic casino style games. In SA, instant win/break-open games may be illegal
+2. Refunds privileges are still retained by the customer under ACL (for faulty goods, not change of mind)
+	1. T&Cs should state that if an item entered into a trade promotion is returned for a change-of-mind refund, the promotional entry is voided (preventing people from buying 6 hoodies, winning 1 free, and returning the other 5 for cash)
+3. 
 
 
 
+revenue model:
+- SaaS
+- Performance based (%)
+- 
+
+
+
+"""Many Australian SaaS promotion platforms either exclude SA residents from instant-win modes"""
