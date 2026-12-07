@@ -26,3 +26,9 @@ A site where two people play a game against each other to win money off the othe
 users playing games for the chance to win discounts on items they're buying 
 Users playing against other users in zero sum games to win "discounts" on items off of each other
 Offering a B2B service that lets merchants offer trade promotions to their customers. Merchant inventory will be the consideration for entry into the trade promotion. 
+
+
+restraints/conditions:
+1. Location agnostic (AU/US/Europe not an issue)
+2. Standalone webapp preferred
+3. Ideally not classified as an online casino that needs casino licences, but not opposed - would just need to budget for costs etc. Ideally fall into trade promotion or prediction market regulation. 
