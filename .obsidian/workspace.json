@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -345,22 +345,22 @@
           }
         ],
         "direction": "vertical",
-        "x": 2382,
+        "x": 416,
         "y": 25,
-        "width": 1058,
+        "width": 1024,
         "height": 799,
         "maximize": false,
         "zoom": 0
       }
     ]
   },
-  "active": "632df911ff7184cf",
+  "active": "4b255df7f7cc4f42",
   "lastOpenFiles": [
+    "Business/Apparate/Corporate Introduction Script.md",
+    "Business/Disco/notes.md",
     "Personal/Buckets/1. Execute.md",
     "Business/CV/Job interviews.md",
-    "Business/Apparate/Corporate Introduction Script.md",
     "Employment Hero Pricing.md",
-    "Business/Disco/notes.md",
     "Personal/Buckets/2. Build.md",
     "Business/Disco/Giveaways.md",
     "RP.md",
