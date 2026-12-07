@@ -80,3 +80,4 @@ revenue model:
 competitors:
 
 https://shopxr.org/
+https://www.komo.tech/
