@@ -49,6 +49,7 @@ User flow:
 3. customer clicks branded Disco widget "Play to Pay: 1 in 6 Chance of getting this item for free"
 4. Disco triggers a payment gateway (likely Stripe) authorisation hold for $100 on the customer's card. 
 5. Customer is redirected to the Disco Modal
+6. Customer is prompted to open a Disco mystery box to reveal their outcome
 
 
 
