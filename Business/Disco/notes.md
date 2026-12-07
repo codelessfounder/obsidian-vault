@@ -32,3 +32,8 @@ restraints/conditions:
 1. Location agnostic (AU/US/Europe not an issue)
 2. Standalone webapp preferred
 3. Ideally not classified as an online casino that needs casino licences, but not opposed - would just need to budget for costs etc. Ideally fall into trade promotion or prediction market regulation. 
+
+-> 
+
+product:
+- B2B service for merchants 
