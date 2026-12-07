@@ -70,8 +70,16 @@ revenue model:
 	3. tier three: ???
 2. Performance based (%)
 	1. 1.5-2.5% of GMV (see ShopXR business model)
+	2. 
 
 
 
 
 """Many Australian SaaS promotion platforms either exclude SA residents from instant-win modes"""
+
+
+
+---
+competitors:
+
+https://shopxr.org/
