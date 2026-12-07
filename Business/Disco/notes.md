@@ -91,4 +91,4 @@ https://www.shortstack.com/
 moat:
 
 1. Disco is the automated legal & permit engine for promotional commerce 
-2. 
+2. Disco's network of hundreds of merchants allow pooling of promotional inventory and ad sped
