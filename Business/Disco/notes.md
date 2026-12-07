@@ -65,7 +65,9 @@ Conditions:
 
 revenue model:
 1. SaaS
-	1. 
+	1. tier one: small brands running campaigns under the permit threshold
+	2. tier two: multi-SKU campaigns, A/B odds testing
+	3. tier three: ???
 2. Performance based (%)
 
 
