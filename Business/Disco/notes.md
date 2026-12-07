@@ -44,8 +44,11 @@ product:
 
 
 User flow:
-1. Merchant setup 
-2. Live checkout flow 
-3. 
+1. customer adds $100 hoodie to their checkout 
+2. customer enters their shipping details and payment method
+3. customer clicks branded Disco widget "Play to Pay: 1 in 6 Chance of getting this item for free"
+4. Disco triggers a payment gateway (likely Stripe) authorisation hold for $100 on the customer's card. 
+5. Customer is redirected to the Disco Modal
+
 
 
