@@ -70,7 +70,8 @@ revenue model:
 	3. tier three: ???
 2. Performance based (%)
 	1. 1.5-2.5% of GMV (see ShopXR business model)
-	2. 
+	2. NB: frame this fee as *software usage fee*, NOT a "cut of the prize pool"
+3. Flat fee (for merchants whose prize pools exceed state permit thresholds)
 
 
 
