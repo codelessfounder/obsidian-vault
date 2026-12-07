@@ -21,3 +21,5 @@ Prediction markets are very much accepted
 A site where two people play a game against each other to win money off the other person to get a discount on the item they're buying. 
 
 
+ What I'm interested in:
+
