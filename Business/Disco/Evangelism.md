@@ -111,3 +111,20 @@ Related notes:
 
 
 
+---
+
+Old Linkedi Whitepaper
+
+Disco is the first online casino where players can gamble for discounts on any purchase they make using AI. 
+
+It contextualises gaming around real purchase- so instead of playing just for cash, users play casino games to cover their actual spend on anything they're buying. 
+
+Whether it’s e-commerce purchases, luxury goods, or travel experiences - Winning a hand of blackjack might mean your new sneakers are free: a Plinko game could cut the cost of your overseas trip in half. 
+
+By merging gaming and commerce, Disco simultaneously redefines online gaming and makes ordinary purchases exciting.
+
+---
+
+
+
+
