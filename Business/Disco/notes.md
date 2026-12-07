@@ -81,3 +81,7 @@ competitors:
 
 https://shopxr.org/
 https://www.komo.tech/
+https://gleam.io/?via=2718623&gad_source=1&gad_campaignid=24451222253&gbraid=0AAAABDRRyLCdDRuLiOwuwr-GdmUFul0ZO&gclid=Cj0KCQiArNTYBhCTARIsAFDons-Y_5wUqZ0C3LMbCY9NZkAxHwKsq34jDcqTXw3u4IDjF203LKdCUxcaAuH-EALw_wcB
+https://www.viralsweep.com/
+https://www.shortstack.com/
+
