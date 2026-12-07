@@ -39,3 +39,4 @@ product:
 - B2B service for merchants 
 - Pooled trade promotion
 - Gamified checkout (b2b conversion and retention SaaS - "gamified promotional discounting with automated AMOE & permit compliance")
+- a lightweight **checkout modal/redirect** using payment authorization holds (authorizing the full cart amount, running the discount game, and capturing only the discounted final amount).
