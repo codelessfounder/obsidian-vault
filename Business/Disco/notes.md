@@ -40,7 +40,12 @@ product:
 - Pooled trade promotion
 - Gamified checkout (b2b conversion and retention SaaS - "gamified promotional discounting with automated AMOE & permit compliance")
 - a lightweight **checkout modal/redirect** using payment authorization holds (authorizing the full cart amount, running the discount game, and capturing only the discounted final amount).
-- prize pool value and entry dates will be capped 
-- 
+- prize pool value and entry dates will be capped (max prize pool in aus without licence is 3000 in ACT, 5000 in SA and 10000 in NSW)
+
+
+User flow:
+1. Merchant setup 
+2. Live checkout flow 
+3. 
 
 
