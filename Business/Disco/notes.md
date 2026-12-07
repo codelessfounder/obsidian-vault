@@ -50,6 +50,7 @@ User flow:
 4. Disco triggers a payment gateway (likely Stripe) authorisation hold for $100 on the customer's card. 
 5. Customer is redirected to the Disco Modal
 6. Customer is prompted to open a Disco mystery box to reveal their outcome
+7. Customer sees the outcome of their 
 
 
 
