@@ -42,6 +42,7 @@ product:
 - a lightweight **checkout modal/redirect** using payment authorization holds (authorizing the full cart amount, running the discount game, and capturing only the discounted final amount).
 - prize pool value and entry dates will be capped (max prize pool in aus without licence is 3000 in ACT, 5000 in SA and 10000 in NSW)
 - Users checkout with Disco to be entered into a prize draw to get their basket for free. Users can enter as many times as they like by doing more checkouts.
+	- there can be many winners in one draw. For example, if the prize pool is $1000 but the merchant AOV is $100, then there can be 10 winners selected at a certain time. 
 
 
 User flow:
