@@ -44,7 +44,8 @@ product:
 - Users checkout with Disco to be entered into a prize draw to get their basket for free. Users can enter as many times as they like by doing more checkouts.
 	- there can be many winners in one draw. For example, if the prize pool is $1000 but the merchant AOV is $100, then there can be 10 winners selected at a certain time. 
 	- merchants can have prize pools over the course of the night, when they know they'll have X number orders to cover the prize pool. 
-	- Disco handles the reveal that occurs when the user enters at checkout. 
+	- Disco handles the reveal that occurs when the user enters at checkout.
+	- the more the user purchases, the more they can win back. E.g. if a user has a $200 basket, their win will be $200, versus if they only ordered $100 of items. 
 
 
 User flow:
