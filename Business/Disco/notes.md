@@ -98,3 +98,8 @@ moat:
 1. Disco is the automated legal & permit engine for promotional commerce 
 2. Disco's network of hundreds of merchants allow pooling of promotional inventory and ad spend
 3. Disco improves checkout conversion by matching win odds and payment methods to each shopper, handling debit cards, buy now pay later, and fraud checks without hurting store margins. Over time, its network learns which buyers need an incentive and blocks serial returners, beating basic discount codes and simple spin-to-win apps so stores stay on the platform.
+
+
+
+
+https://www.reddit.com/r/cheapflights/comments/1t3bcgg/is_there_an_aiwebsite_that_takes_in/
