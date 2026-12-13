@@ -586,7 +586,7 @@ Public Sector:
 - Teachers 
 - Doctors 
 - NSW eductaiton
-- POlice officers 
+- Police officers 
 - Civil Contruction 
 - Council
 
