@@ -22,4 +22,6 @@ Discovery:
 - Who managers ER day to day? 
 
 
-The goal: book in a time with 
+The goal: book in a time with Lachlan to run through the platform but with enough discovery to sell against in the demo 
+
+
