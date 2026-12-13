@@ -17,4 +17,9 @@ Email (yes)
 
 
 Discovery:
-- What do they use for HR support 
+- What do they use for HR support?
+- What do they have in place for ER/HR related to software and documents?
+- Who managers ER day to day? 
+
+
+The goal: book in a time with 
