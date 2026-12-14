@@ -73,9 +73,10 @@ BrightHR position the value:
 
 2. Create perceived value 
 	1. day to dar ER bottlenecks
-		1. Benefit:That's something we've done to help multi-site age care operators like yourself
-	2. spreadsheets, documents, mutli site consistency 
-		1. Benefit:  
+		1. Benefit: 
+	2. spreadsheets, documents, multi site consistency 
+		1. Benefit: BrightHRs software suite turns your existing multi-site onboarding and shift compliance into a single source of truth so you know that every carer and curse across all facilities are working off the exact same sign off policy.  
+		2. 
 
 
 Next step:
