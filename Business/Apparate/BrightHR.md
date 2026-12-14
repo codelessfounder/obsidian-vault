@@ -53,10 +53,10 @@ Before we get into systems, roughly how many staff are you managing across the c
 When employment relations question come up - be it, award interpretation, a disciplinary matter or a peculiar contract - what are you guys currently relying on for HR support? (uncovers expensive external lawyers or relying on a generalist)
 - 
 
-In terms of managing admin assets, HR paperwork, policies, shift tracking - is that in spreadsheets and shared drives, or do you have a dedicated HR software in place?  (shows fragmentation, version control gaps, manual double handling in their expansion)
+In terms of managing admin assets (HR paperwork, policies, shift tracking)  is that in spreadsheets and shared drives, or do you have a dedicated HR software in place?  (shows fragmentation, version control gaps, manual double handling in their expansion)
 - 
 
-Day to Day, is it yourself who's responsible for handling staff questions and complaints and general ER issues - does everything bottle neck with you as operations manager, or do site'team leads handle the first line? 
+Day to Day, is it yourself who's responsible for handling staff questions and complaints and general ER issues - does everything bottle neck with you as operations manager, or is there someone else in the team that assists you? 
 - If it is just you, how many hours a day do you spend doing this work - and how do you think the team would spend the extra money you gusy save if you were able to free up those hours? 
 
 
@@ -79,7 +79,9 @@ BrightHR position the value:
 
 
 Perceived value:
-- I geuss to put it into perspective, if you're spending around ten hours a week chasing rosters, policies, and HR questions—at an Ops Manager's rate, that's roughly thirteen grand and more than six full workweeks of your time burned in the first six months alone, before you even count external legal fees. - if you guys had the extra money, what would you do with it? 
+- I geuss to put it into perspective, if you're spending around ten hours a week chasing rosters, policies, and HR questions—at an Ops Manager's rate, that's roughly thirteen grand and more than six full workweeks of your time burned in the first six months alone, before you even count external legal fees. - if you guys had the extra money, what would you do with it?
+
+Are they any other stakeholders?
 
 
 Next step:
@@ -91,5 +93,19 @@ Objections:
 
 1. Send me an email (if i was to send a email, what would you like to see in it)
 2. Price (variable based on the company headcount and the modules your company will need - the walkthrough will amp the exact setup for yout currenty team, and i'll put the numbers up on the screenso you know whether it stacks up commercially against what you're spending externally. How do you feel about that?)
+
+
+
+
+
+
+
+
+---
+
+
+notes 
+
+
 
  
