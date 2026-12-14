@@ -48,10 +48,13 @@ Yeah good afternoon Lachlan its Harry from BrightHR, how's your afternoon going?
 Profiling
 
 Before we get into systems, roughly how many staff are you managing across the centre right now, and whats the split between full time, part time and casual shift workers? (scale, award/penalty complexity, shows degree of how painful manual admin is)
+- 
 
 When employment relations question come up - be it, award interpretation, a disciplinary matter or a peculiar contract - what are you guys currently relying on for HR support? (uncovers expensive external lawyers or relying on a generalist)
+- 
 
 In terms of managing admin assets, HR paperwork, policies, shift tracking - is that in spreadsheets and shared drives, or do you have a dedicated HR software in place?  (shows fragmentation, version control gaps, manual double handling in their expansion)
+- 
 
 Day to Day, is it yourself who's responsible for handling staff questions and complaints and general ER issues - does everything bottle neck with you as operations manager, or do site'team leads handle the first line? 
 - If it is just you, how many hours a day do you spend doing this work - and how do you think the team would spend the extra money you gusy save if you were able to free up those hours? 
