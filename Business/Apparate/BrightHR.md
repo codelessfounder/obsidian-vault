@@ -25,3 +25,9 @@ Discovery:
 The goal: book in a time with Lachlan to run through the platform but with enough discovery to sell against in the demo 
 
 
+
+
+
+Questions:
+
+1. If a client a defaults on payments, do they 
