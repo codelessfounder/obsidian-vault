@@ -78,7 +78,8 @@ BrightHR position the value:
 		1. Benefit: BrightHRs software suite turns your existing multi-site onboarding and shift compliance into a single source of truth so you know that every carer and curse across all facilities are working off the exact same sign off policy.  
 
 
-Perceived value 
+Perceived value:
+- I geuss to put it into perspective, if you're spending around ten hours a week chasing rosters, policies, and HR questions—at an Ops Manager's rate, that's roughly thirteen grand and more than six full workweeks of your time burned in the first six months alone, before you even count external legal fees. - if you guys had the extra money, what would you do with it? 
 
 
 Next step:
