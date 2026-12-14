@@ -53,7 +53,10 @@ When employment relations question come up - be it, award interpretation, a disc
 
 In terms of managing admin assets, HR paperwork, policies, shift tracking - is that in spreadsheets and shared drives, or do you have a dedicated HR software in place?  (shows fragmentation, version control gaps, manual double handling in their expansion)
 
-Day to Day, who's actuallt 
+Day to Day, is it yourself who's responsible for handling staff questions and complaints and general ER issues - does everything bottle neck with you as operations manager, or do site'team leads handle the first line? 
+- If it is just you, how many hours a day do you spend doing this work - and how do you think the team would spend the extra money you gusy save if you were able to free up those hours? 
+
+
 
 BrightHR position the value: 
 
