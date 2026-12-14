@@ -107,5 +107,19 @@ Objections:
 notes 
 
 
+pay rates are hard to juggle 
+different 
+HR support - In house, adhoc
+-lawer
+- under payment issues 
+- wrong award range 
+- undocumented fee
+
+HR tracking 
+- Shift care 
+
+Falls all on you
+- consults on manager 
+- 
 
  
