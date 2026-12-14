@@ -75,7 +75,7 @@ BrightHR position the value:
 	1. day to dar ER bottlenecks
 		1. Benefit:That's something we've done to help multi-site age care operators like yourself
 	2. spreadsheets, documents, mutli site consistency 
-		1. 
+		1. Benefit:  
 
 
 Next step:
