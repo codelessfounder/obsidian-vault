@@ -20,6 +20,11 @@ Discovery:
 - What do they use for HR support?
 - What do they have in place for ER/HR related to software and documents?
 - Who managers ER day to day? 
+  
+  
+Pitch:
+
+
 
 
 The goal: book in a time with Lachlan to run through the platform but with enough discovery to sell against in the demo 
