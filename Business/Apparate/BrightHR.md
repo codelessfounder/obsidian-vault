@@ -42,6 +42,8 @@ Questions:
 
 Intro
 
+Yeah good afternoon Lachlan its Harry from BrightHR, how's your afternoon going? Sweet, thanks for taking the time to answer my call, and I know you're probably super busy today 
+
 Profiling
 
 BrightHR position the value: 
