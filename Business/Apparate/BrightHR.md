@@ -72,14 +72,12 @@ BrightHR position the value:
 
 Next step:
 
-Look, I don't want to throw a bunch of features at you over the phone, I feel itd make much more sense fro you to be able to visualise How BrightHRs sweet of products will actuall fit together to solve those problems. WHat we can do is jump on a wuick video call this week to see how Bright will free up that time for you guys this week. 
-
-
-
+Look, I don't want to throw a bunch of features at you over the phone, I feel itd make much more sense fro you to be able to visualise How BrightHRs sweet of products will actuall fit together to solve those problems. When would be the best time this week for us to jump on a quick 20 min video call so I can share my screen and tou can see how implementing Bright will help you.? 
 
 
 Objections:
 
-1. Send me an email 
-2. 
+1. Send me an email (if i was to send a email, what would you like to see in it)
+2. Price (variable based on the company headcount and the modules your company will need - the walkthrough will amp the exact setup for yout currenty team, and i'll put the numbers up on the screenso you know whether it stacks up commercially against what you're spending externally. How do you feel about that?)
+
  
