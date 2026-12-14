@@ -57,6 +57,12 @@ Day to Day, is it yourself who's responsible for handling staff questions and co
 - If it is just you, how many hours a day do you spend doing this work - and how do you think the team would spend the extra money you gusy save if you were able to free up those hours? 
 
 
+Assumed answers:
+- 40-80 shift workers accross FT, PT, CAS
+- spreadsheets/shared drives 
+- adhoc external laywers, winging fair work questions
+
+
 
 BrightHR position the value: 
 
