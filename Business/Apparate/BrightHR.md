@@ -70,7 +70,9 @@ Assumed answers:
 BrightHR position the value: 
 
 1. reiterate the pain points 
+
 2. Create perceived value 
+- That's something we've done to help multi-site age care operators like yourself 
 
 
 Next step:
