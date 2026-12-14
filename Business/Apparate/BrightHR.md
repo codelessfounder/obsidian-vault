@@ -67,13 +67,12 @@ Assumed answers:
 BrightHR position the value: 
 
 1. reiterate the pain points 
-2. 
-
-
-
+2. Create perceived value 
 
 
 Next step:
+
+Look, I don't want to throw a bunch of features at you over the phone, I feel itd make much more sense fro you to be able to visualise How BrightHRs sweet of products will actuall fit together to solve those problems. WHat we can do is jump on a wuick video call this week to see how Bright will free up that time for you guys this week. 
 
 
 
