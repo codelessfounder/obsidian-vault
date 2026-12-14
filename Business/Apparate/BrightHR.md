@@ -30,4 +30,5 @@ The goal: book in a time with Lachlan to run through the platform but with enoug
 
 Questions:
 
-1. If a client a defaults on payments, do they 
+1. Do we get paid out for the deal month or monthly? 
+2. 
