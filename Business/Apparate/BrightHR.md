@@ -64,9 +64,14 @@ Assumed answers:
 - Handling all HR issues himself 
 
 
-
-
 BrightHR position the value: 
+
+1. reiterate the pain points 
+2. 
+
+
+
+
 
 Next step:
 
