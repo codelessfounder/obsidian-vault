@@ -50,7 +50,7 @@ Profiling
 Before we get into systems, roughly how many staff are you managing across the centre right now, and whats the split between full time, part time and casual shift workers? (scale, award/penalty complexity, shows degree of how painful manual admin is)
 - 
 
-When employment relations question come up - be it, award interpretation, a disciplinary matter or a peculiar contract - what are you guys currently relying on for HR support? (uncovers expensive external lawyers or relying on a generalist)
+When more complex employment relations question come up - be it, award interpretation, a disciplinary matter or a peculiar contract - what are you guys currently relying on for HR support? (uncovers expensive external lawyers or relying on a generalist)
 - 
 
 In terms of managing admin assets (HR paperwork, policies, shift tracking)  is that in spreadsheets and shared drives, or do you have a dedicated HR software in place?  (shows fragmentation, version control gaps, manual double handling in their expansion)
