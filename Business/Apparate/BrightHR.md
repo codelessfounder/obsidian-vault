@@ -53,7 +53,7 @@ When employment relations question come up - be it, award interpretation, a disc
 
 In terms of managing admin assets, HR paperwork, policies, shift tracking - is that in spreadsheets and shared drives, or do you have a dedicated HR software in place?  (shows fragmentation, version control gaps, manual double handling in their expansion)
 
-
+Day to Day, who's actuallt 
 
 BrightHR position the value: 
 
