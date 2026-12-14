@@ -61,6 +61,8 @@ Assumed answers:
 - 40-80 shift workers accross FT, PT, CAS
 - spreadsheets/shared drives 
 - adhoc external laywers, winging fair work questions
+- Handling all HR issues himself 
+
 
 
 
