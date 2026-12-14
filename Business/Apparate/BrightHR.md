@@ -47,7 +47,7 @@ Yeah good afternoon Lachlan its Harry from BrightHR, how's your afternoon going?
 
 Profiling
 
-Before we get into systems, roughly how many staff are you managing across the centre right now, and whats the split between full time, part time and casual shift workers? (scale, award/penalty complexity, % how painful manual admin is)
+Before we get into systems, roughly how many staff are you managing across the centre right now, and whats the split between full time, part time and casual shift workers? (scale, award/penalty complexity, shows degree of how painful manual admin is)
 
 When employment relations question come up - be it, award interpretation, a disciplinary matter or a peculiar contract - what are you guys currently relying on for HR support? (uncovers expensive external lawyers or relying on a generalist)
 
