@@ -98,7 +98,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Recrui",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -122,7 +122,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -300,7 +301,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf409305dd38c283",
+  "active": "f0cef537faf5dbf1",
   "lastOpenFiles": [
     "Personal/Buckets/1. Execute.md",
     "Business/Apparate/BrightHR.md",

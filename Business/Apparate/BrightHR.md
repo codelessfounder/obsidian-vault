@@ -36,4 +36,9 @@ The goal: book in a time with Lachlan to run through the platform but with enoug
 Questions:
 
 1. Do we get paid out for the deal month or monthly? 
-2. 
+
+
+
+
+Intro: 
+ 
