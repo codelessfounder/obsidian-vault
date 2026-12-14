@@ -42,7 +42,9 @@ Questions:
 
 Intro
 
-Yeah good afternoon Lachlan its Harry from BrightHR, how's your afternoon going? Sweet, thanks for taking the time to answer my call, and I know you're probably super busy today with the new site expansion, I just had a couple of questions 
+Yeah good afternoon Lachlan its Harry from BrightHR, how's your afternoon going? Sweet, thanks for taking the time to answer my call, and I know you're probably super busy today with the new site expansion, I just wanted to quickly discuss the dynamic of your HR processes at considering how you guys guys are frowing, did you have a 5 mins for me? 
+
+
 
 Profiling
 
