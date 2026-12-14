@@ -40,5 +40,20 @@ Questions:
 
 
 
-Intro: 
+Intro
+
+Profiling
+
+BrightHR position the value: 
+
+Next step:
+
+
+
+
+
+Objections:
+
+1. Send me an email 
+2. 
  
