@@ -76,7 +76,9 @@ BrightHR position the value:
 		1. Benefit: Our 24/7 HR advice line essentially give your team leads a legallt backed HR safety net on speed dial so you cut external legal bills to zero and stop losing your own hours in the day to guesswork.
 	2. spreadsheets, documents, multi site consistency 
 		1. Benefit: BrightHRs software suite turns your existing multi-site onboarding and shift compliance into a single source of truth so you know that every carer and curse across all facilities are working off the exact same sign off policy.  
-		2. 
+
+
+Perceived value 
 
 
 Next step:
