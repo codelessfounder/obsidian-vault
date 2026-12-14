@@ -84,7 +84,7 @@ Perceived value:
 
 Next step:
 
-Look, I don't want to throw a bunch of features at you over the phone, I feel itd make much more sense fro you to be able to visualise How BrightHRs sweet of products will actuall fit together to solve those problems. When would be the best time this week for us to jump on a quick 20 min video call so I can share my screen and tou can see how implementing Bright will help you.? 
+Look, I don't want to throw a bunch of features at you over the phone, I feel itd make much more sense fro you to be able to visualise How BrightHRs sweet of products will actuall fit together to solve those problems. When would be the best time this week for us to jump on a quick 20 min video call so I can share my screen and tou can see how implementing Bright can help you focus on that high level operational work that directly helps residents. 
 
 
 Objections:
