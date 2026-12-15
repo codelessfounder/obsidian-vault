@@ -16,5 +16,8 @@ Things to do before flight:
 - Gym 
 - Call Liv 
 - redownload dating apps 
+- suit pants measurements
+
+
 
 
