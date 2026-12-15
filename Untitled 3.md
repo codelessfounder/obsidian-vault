@@ -20,6 +20,9 @@ Things to do before flight:
 - book china hotels
 - Dad's shirt 
 - Pay rent 
+- face sunscreen
+
+
 
 
 
