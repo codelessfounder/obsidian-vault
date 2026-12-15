@@ -15,3 +15,6 @@ Things to do before flight:
 - Work on Disco 
 - Gym 
 - Call Liv 
+- redownload dating apps 
+
+
