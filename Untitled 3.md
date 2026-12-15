@@ -17,7 +17,7 @@ Things to do before flight:
 - Call Liv 
 - redownload dating apps 
 - suit pants measurements
-
+- book china hotels
 
 
 
